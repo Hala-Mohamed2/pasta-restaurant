@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.home{
+    background-image: url(../public/images/unnamed.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
